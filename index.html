@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MemoGlitch — Extension Setup Guide &amp; ZIP Download</title>
+    <meta
+      name="description"
+      content="Download MemoGlitch (Browser Memory Toolkit) ZIP and follow the step-by-step setup guide for Chrome, Edge, Brave, and extension-ready Android browsers."
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icon32.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="assets/icon128.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#top">
+          <img src="assets/logo.png" alt="MemoGlitch Logo" />
+          <span>MemoGlitch</span>
+          <span class="pill-ver" data-mg-version>v1.0.62</span>
+        </a>
+        <nav class="nav-links" aria-label="Section navigation">
+          <a href="#setup-steps">Setup Guide</a>
+          <a href="#mobile-browsers">Mobile &amp; Browsers</a>
+          <a href="#how-to-use">How to Use</a>
+        </nav>
+        <a class="btn btn-primary btn-sm" href="downloads/memo-glitch-latest.zip" download>
+          Download ZIP
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Browser Memory Toolkit • Explore Beyond the Browser</div>
+          <h1>Inspect &amp; Modify Live Browser Values in Seconds</h1>
+          <p class="lead">
+            <strong>MemoGlitch</strong> adds a sleek floating workspace inside desktop and extension-capable mobile
+            browsers to scan and edit WebAssembly heaps, JavaScript engine variables (PlayCanvas, Unity WebGL, Godot,
+            Phaser, Construct, RPG Maker), closure wrappers, Web Storage, IndexedDB, speed multipliers, and virtual clocks.
+          </p>
+
+          <div class="dl-box" id="download">
+            <div class="dl-actions">
+              <a
+                id="download-zip-btn"
+                class="btn btn-primary"
+                href="downloads/memo-glitch-latest.zip"
+                download
+              >
+                Download Extension ZIP
+              </a>
+              <a
+                id="download-versioned-btn"
+                class="btn btn-ghost"
+                href="downloads/memo-glitch-v1.0.62.zip"
+                download
+              >
+                memo-glitch-v1.0.62.zip
+              </a>
+            </div>
+            <div class="dl-meta">
+              <span>Release: <strong data-mg-version>v1.0.62</strong></span>
+              <span>Archive Size: <strong data-mg-size>299.2 KB</strong></span>
+              <span>SHA-256: <code data-mg-sha>7293039b29a5c30f...</code></span>
+            </div>
+            <p class="dl-note">
+              Desktop: extract the ZIP once and select the folder with <code>manifest.json</code> in <strong>Load unpacked</strong>.
+              Android (Kiwi / Lemur / Mises): import the <code>.zip</code> file directly in Extensions!
+            </p>
+          </div>
+        </div>
+
+        <div class="shot-frame">
+          <img
+            src="assets/screenshots/step4-live-scan.png"
+            alt="MemoGlitch floating panel scanning and modifying live game values"
+          />
+          <p class="shot-cap">Live MemoGlitch scanner modifying closure &amp; runtime values in Chrome</p>
+        </div>
+      </section>
+
+      <section id="setup-steps" class="sec">
+        <div class="sec-head">
+          <h2>Step-by-Step Setup Guide</h2>
+          <p>Install MemoGlitch in under a minute using Chromium Developer Mode—no store wait required.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">1</span>
+              <h3>Download &amp; Extract the ZIP Package</h3>
+            </div>
+            <p>
+              Click <strong>Download Extension ZIP</strong> above to save <code>memo-glitch-latest.zip</code>. On Windows,
+              macOS, or Linux, extract the ZIP archive so you have a folder containing <code>manifest.json</code> at its root.
+            </p>
+            <div class="step-shot">
+              <img src="assets/screenshots/step1-download.png" alt="Step 1: Download and extract the MemoGlitch ZIP package" />
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">2</span>
+              <h3>Open Extensions &amp; Enable Developer Mode</h3>
+            </div>
+            <p>
+              Paste your browser's extensions URL into the address bar, press Enter, and turn ON the
+              <strong>Developer mode</strong> switch in the top-right corner.
+            </p>
+            <div class="copy-row">
+              <button type="button" class="copy-chip" data-copy="chrome://extensions">Copy chrome://extensions</button>
+              <button type="button" class="copy-chip" data-copy="edge://extensions">Copy edge://extensions</button>
+              <button type="button" class="copy-chip" data-copy="brave://extensions">Copy brave://extensions</button>
+            </div>
+            <div class="step-shot">
+              <img src="assets/screenshots/step2-devmode.png" alt="Step 2: Chrome Extensions page with Developer mode and Load unpacked" />
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">3</span>
+              <h3>Click "Load unpacked" &amp; Pin MemoGlitch</h3>
+            </div>
+            <p>
+              Click <strong>Load unpacked</strong> at the top-left of the Extensions page and pick your extracted folder
+              containing <code>manifest.json</code>. Once MemoGlitch <span data-mg-version>v1.0.62</span> appears, pin its icon for instant access.
+            </p>
+            <div class="step-shot">
+              <img src="assets/screenshots/step3-load-unpacked.png" alt="Step 3: MemoGlitch extension loaded via Load unpacked in Chrome" />
+            </div>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">4</span>
+              <h3>Launch on Any Game / Web App &amp; Modify Values</h3>
+            </div>
+            <p>
+              Open a target tab, click the MemoGlitch icon (or press <code>Alt+Shift+C</code>), pick your target iframe or
+              <strong>All Frames</strong>, scan your current number, refine with <strong>Next Scan</strong>, and update via <strong>Set</strong> or <strong>Freeze</strong>.
+            </p>
+            <div class="step-shot">
+              <img src="assets/screenshots/step4-live-scan.png" alt="Step 4: Scanning and editing values inside MemoGlitch" />
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="mobile-browsers" class="sec">
+        <div class="sec-head">
+          <h2>Mobile Setup &amp; Supported Browsers</h2>
+          <p>
+            You can run MemoGlitch and modify live values on Android phones too by using a Chromium-based mobile browser
+            that supports Chrome extensions and Developer Mode.
+          </p>
+        </div>
+
+        <div class="mobile-split">
+          <div>
+            <div class="card-grid">
+              <div class="info-card">
+                <h3>Kiwi Browser (Android) <span class="tag-ok">Full .zip Support</span></h3>
+                <p>
+                  Kiwi supports desktop Chrome extensions and direct <code>.zip</code> loading:
+                </p>
+                <ul>
+                  <li>Open <code>⋮ Menu → Extensions</code> (<code>kiwi://extensions</code>).</li>
+                  <li>Toggle <strong>Developer mode</strong> ON.</li>
+                  <li>Tap <strong>+ (from .zip/.crx/.user.js)</strong> and pick <code>memo-glitch-latest.zip</code>.</li>
+                  <li>Open any web game, tap <code>⋮ → MemoGlitch</code>, scan and modify values on touch screens.</li>
+                </ul>
+              </div>
+
+              <div class="info-card">
+                <h3>Lemur Browser (Android) <span class="tag-ok">.zip &amp; Dev Mode</span></h3>
+                <p>
+                  Chromium mobile browser with built-in Chrome extension engine:
+                </p>
+                <ul>
+                  <li>Open Extensions settings and switch on <strong>Developer mode</strong>.</li>
+                  <li>Load <code>memo-glitch-latest.zip</code> directly or via extracted folder.</li>
+                  <li>Launch MemoGlitch from the extensions tray on active game tabs to edit values.</li>
+                </ul>
+              </div>
+
+              <div class="info-card">
+                <h3>Quetta &amp; Mises (Android) <span class="tag-ok">Extension Ready</span></h3>
+                <p>
+                  Android Chromium browsers supporting Chrome extension packages and unpacked/ZIP imports under Extensions developer settings, enabling mobile scanning &amp; editing.
+                </p>
+              </div>
+
+              <div class="info-card">
+                <h3>Edge Canary (Android) <span class="tag-warn">Developer Testing</span></h3>
+                <p>
+                  Supports Chromium developer extension testing via <code>edge://flags</code> (Android extension flags) and Developer Options inside Extensions.
+                </p>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Browser / Platform</th>
+                    <th>Developer Mode / ZIP Load</th>
+                    <th>Modify Values</th>
+                    <th>How to Open MemoGlitch</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Desktop Chrome / Chromium</strong></td>
+                    <td>Yes (Extract ZIP → Load unpacked)</td>
+                    <td>Full Support</td>
+                    <td>Toolbar icon or <code>Alt+Shift+C</code></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Edge / Brave / Opera / Vivaldi / Arc</strong></td>
+                    <td>Yes (Extensions → Developer mode)</td>
+                    <td>Full Support</td>
+                    <td>Toolbar extension button or shortcut</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Android: Kiwi / Lemur / Quetta / Mises</strong></td>
+                    <td>Yes (Direct <code>.zip</code> import)</td>
+                    <td>Supported + Touch Pause</td>
+                    <td>Browser <code>⋮ Menu</code> → MemoGlitch</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Default Chrome Android / iOS Safari</strong></td>
+                    <td>No (Custom unpacked ZIPs restricted)</td>
+                    <td>Not Supported</td>
+                    <td>Use Kiwi/Lemur/Quetta on Android or Desktop Chrome</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="shot-frame">
+            <img
+              src="assets/screenshots/step5-mobile-view.png"
+              alt="MemoGlitch running on mobile viewport modifying game values"
+            />
+            <p class="shot-cap">Mobile viewport workflow (touch friendly, 100% local execution)</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="how-to-use" class="sec">
+        <div class="sec-head">
+          <h2>How to Use MemoGlitch Effectively</h2>
+          <p>Quick reference for locating exact, rounded, closure-hidden, or WebAssembly values cleanly.</p>
+        </div>
+
+        <div class="card-grid">
+          <div class="info-card">
+            <h3>1. Pick the Right Frame Context</h3>
+            <p>
+              Most embedded web games run inside an <code>&lt;iframe&gt;</code>. MemoGlitch auto-picks the top-scored game frame
+              (e.g., <code>[Iframe] PlayCanvas</code> or <code>Unity WebGL</code>), or you can pick <strong>All Frames</strong> to search top + child frames together.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>2. Choose Condition &amp; Data Type</h3>
+            <p>
+              Leave Data Type on <strong>All (Auto)</strong> (or pick <strong>Float64</strong> / <strong>Int32</strong> for known formats). Use <code>= Exact</code> for clear integers, <code>~ Approx</code> if the HUD rounds floats, or <code>? Unknown</code> + <code>~ Changed</code> / <code>+ Increased</code> for hidden bars.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>3. Enable Closure &amp; HUD Sync</h3>
+            <p>
+              Keep <strong>Capture Closures &amp; Wrappers</strong> and <strong>Probe UI Readers &amp; Sync HUD</strong> enabled in Settings so closure-scoped BigNumber/Decimal wallets appear and sync the HUD right after you click <strong>Set</strong>.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>4. Memory Lab, Speed &amp; Profiles</h3>
+            <p>
+              Use <strong>Lab</strong> for XOR/affine/bitmask scans, <strong>Speed</strong> for <code>0.1x–100x</code> simulation or time skips, and <strong>Watchlist</strong> to lock values and save per-site workspace profiles.
+            </p>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>Authorized Use &amp; Local Privacy:</strong> MemoGlitch operates 100% locally inside your browser tab—no external
+          telemetry or servers are used. Use this toolkit responsibly only in single-player, sandboxed, QA testing, or authorized environments.
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-flex">
+        <span>MemoGlitch • Built by <strong>ElseSourav</strong></span>
+        <span>
+          <a href="https://elsesourav.com" target="_blank" rel="noopener noreferrer">elsesourav.com</a> ·
+          <a href="mailto:contact@elsesourav.com">contact@elsesourav.com</a>
+        </span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
