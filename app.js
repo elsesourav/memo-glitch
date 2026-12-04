@@ -13,13 +13,11 @@ async function loadReleaseMeta() {
       el.textContent = meta.sha256 ? `${meta.sha256.slice(0, 16)}...` : "";
       el.setAttribute("data-full-sha", meta.sha256 || "");
     });
+    document.querySelectorAll("[data-mg-filename]").forEach((el) => {
+      if (meta.versionedFileName) el.textContent = meta.versionedFileName;
+    });
     const zipBtn = document.getElementById("download-zip-btn");
     if (zipBtn && meta.downloadPath) zipBtn.setAttribute("href", meta.downloadPath);
-    const verBtn = document.getElementById("download-versioned-btn");
-    if (verBtn && meta.versionedFileName) {
-      verBtn.setAttribute("href", `downloads/${meta.versionedFileName}`);
-      verBtn.textContent = meta.versionedFileName;
-    }
   } catch {}
 }
 

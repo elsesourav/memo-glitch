@@ -2,54 +2,44 @@
   <img src="./assets/logo.png" alt="MemoGlitch Emblem" width="96" />
 </p>
 
-<h1 align="center">MemoGlitch — Setup Guide &amp; Release Download</h1>
+<h1 align="center">MemoGlitch — Setup Guide &amp; Extension ZIP</h1>
 
 <p align="center">
   <strong>Browser Memory Toolkit • Explore Beyond the Browser.</strong><br/>
-  Scan, monitor, snapshot-diff, and modify live browser values locally across Desktop &amp; Extension-Ready Android Browsers.
+  Scan, monitor, snapshot-diff, and modify live browser values locally across Desktop &amp; Load-Unpacked Compatible Android Browsers.
 </p>
 
 ---
 
-## 🌐 Interactive Setup Page & Direct Download
+## 🌐 Live Setup Guide & Direct ZIP Download
 
-- **Live Setup Guide (`index.html`)**: [https://elsesourav.github.io/memo-glitch/](https://elsesourav.github.io/memo-glitch/)
-- **Direct Extension Archive (ZIP)**: [`downloads/memo-glitch-latest.zip`](./downloads/memo-glitch-latest.zip)
+- **Setup Website (`index.html`)**: [https://elsesourav.github.io/memo-glitch/](https://elsesourav.github.io/memo-glitch/)
+- **Download Extension ZIP**: [`downloads/memo-glitch-latest.zip`](./downloads/memo-glitch-latest.zip)
 
-> Source code is kept private in a separate repository; this public repository hosts the setup documentation, step-by-step screenshots, and pre-built unpacked `.zip` releases.
+> Source code is kept private in a separate repository; this public repository hosts the setup documentation, visual screenshots, browser compatibility notes, and pre-built `.zip` releases with `manifest.json` at the root.
 
 ---
 
 ## 🖥️ Desktop Setup (Chrome / Edge / Brave / Vivaldi / Opera / Arc)
 
-1. **Download & Extract**: Download [`memo-glitch-latest.zip`](./downloads/memo-glitch-latest.zip) and unzip it once so you see `manifest.json` inside the extracted folder.
-2. **Open Extensions**: Go to `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
-3. **Enable Developer Mode**: Switch **Developer mode** ON in the top-right corner.
-4. **Load Unpacked**: Click **Load unpacked**, choose the extracted folder containing `manifest.json`, and pin **MemoGlitch** to your toolbar (`Alt+Shift+C` shortcut).
+1. **Download & Extract**: Download [`memo-glitch-latest.zip`](./downloads/memo-glitch-latest.zip) and unzip it once so `manifest.json` sits directly inside the extracted folder.
+2. **Enable Developer Mode**: Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`) and toggle **Developer mode** ON at the top-right.
+3. **Load Unpacked**: Click **Load unpacked** (top-left) and select the extracted folder containing `manifest.json`.
+4. **Open Top-Right Extension Popup**: Click the **Extensions puzzle icon** in the top-right browser bar, pin **MemoGlitch**, and click its icon (or press `Alt+Shift+C`) to launch the floating popup on any tab.
+5. **Scan & Modify Values**: Select your target `[Iframe]` or **All Frames**, enter a value, click **New Scan**, refine with **Next Scan**, and update via **Set** or **Freeze**.
 
 ---
 
-## 📱 Mobile Browser Setup (Android Extensions)
+## 📱 Mobile Setup (Load Unpacked Compatible Android Browsers)
 
-On Android, standard Chrome blocks custom extensions—use an extension-capable Chromium mobile browser instead:
+Standard Chrome on Android and iOS Safari block unpacked extension loading. On Android, use one of these Chromium extension browsers that support Developer Mode and local extension loading:
 
-| Mobile Browser | ZIP / Developer Mode | Steps to Load &amp; Modify Values |
+| Android Browser | Local Extension Support | How to Load & Modify Values |
 | :--- | :--- | :--- |
-| **Kiwi Browser** | Direct `.zip` import | `⋮ Menu → Extensions` (`kiwi://extensions`) → Enable **Developer mode** → tap **`+ (from .zip/.crx/.user.js)`** → pick `memo-glitch-latest.zip` directly → open `⋮ → MemoGlitch` on any game tab. |
-| **Lemur Browser** | `.zip` &amp; Developer Mode | Open **Extensions** → turn ON **Developer mode** → import `memo-glitch-latest.zip` → launch from extension menu to scan &amp; edit values. |
-| **Quetta / Mises** | Extension Support | Open Extensions settings, enable extension loading, import `.zip` / unpacked folder, and launch on any page. |
-| **Edge Canary (Android)** | Dev Extension Flag | Enable Android extension testing in `edge://flags` and load in Extensions Developer options. |
-
-> `manifest.json` sits directly at the **root** of `memo-glitch-latest.zip`, so Android browsers can import the `.zip` without unzipping while desktop browsers extract it into one clean folder.
-
----
-
-## ⚙️ Basic Usage & Features
-
-- **Scopes**: `All Scopes`, `WASM Memory` (`Int32`..`Float64`), `JS Variables`, `Web Storage`, and `IndexedDB`.
-- **Frame Selection**: Inspect `[Top]`, specific `[Iframe]` game frames (PlayCanvas, Unity WebGL, Godot, Phaser, Construct, RPG Maker), or **`All Frames`** simultaneously.
-- **Closure & BigNumber Capture**: Keep **Capture Closures & Wrappers** and **Probe UI Readers & Sync HUD** enabled in **Settings** to catch closure wallets and refresh UI counters after edits.
-- **Memory Lab & Speed**: Relative fuzzy snapshots, XOR/affine/bitmask analysis, speed multiplier (`0.1x–100x`), time skip (`+Date`/`performance.now`), and persistent Watchlist profiles.
+| **Kiwi Browser** | Developer Mode + **Load unpacked** / `.zip` | Open `kiwi://extensions` → **Developer mode** ON → **Load unpacked** or `+ (from .zip/.crx)` (`memo-glitch-latest.zip`) → open `⋮ → MemoGlitch`. *(Legacy project; stable APKs work.)* |
+| **Titanium Browser** | Developer Mode + **Load unpacked** / `.zip` | Open `chrome://extensions` → **Developer mode** ON → **Load unpacked** folder picker or direct `.zip`. |
+| **Ultimatum Browser** | Developer Mode + **Load unpacked** | Enable Extensions **Developer mode** → load unzipped folder or local package → launch from browser menu. |
+| **Lemur Browser** | Developer Mode + `.crx` import | Supports local `.crx` package installs in Extensions settings (pack extracted folder via desktop Chrome first if needed). |
 
 ---
 
