@@ -1,11 +1,11 @@
 {
   "name": "MemoGlitch",
-  "version": "1.0.63",
+  "version": "1.0.64",
   "fileName": "memo-glitch-latest.zip",
-  "versionedFileName": "memo-glitch-v1.0.63.zip",
-  "sizeBytes": 312870,
-  "sizeLabel": "305.5 KB",
-  "sha256": "2bd9c0345da1e13b4509f757ee18aefe4f515028cee9172a1afcad40419969bf",
-  "updatedAt": "2026-12-04T08:59:08.627Z",
+  "versionedFileName": "memo-glitch-v1.0.64.zip",
+  "sizeBytes": 313083,
+  "sizeLabel": "305.7 KB",
+  "sha256": "9ebbfcabe2b6a630e987eb1d5457dc15a05f0b38217cd8c9db6a9eb416d20df1",
+  "updatedAt": "2026-12-04T09:04:43.193Z",
   "downloadPath": "downloads/memo-glitch-latest.zip"
 }
